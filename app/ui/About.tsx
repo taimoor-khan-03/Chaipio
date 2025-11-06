@@ -40,7 +40,7 @@ const About = () => {
     ];
 
     return (
-        <section className="section px-60 py-20 text-black flex flex-col gap-4">
+        <section className="section px-6 sm:px-10 md:px-16 lg:px-28 xl:px-30 py-20 text-black flex flex-col gap-4 sm-w-screen">
             <h1 className="text-2xl font-bold">About company</h1>
             <h1 className="text-5xl font-bold">
                 Quality ceylon tea production
@@ -50,7 +50,7 @@ const About = () => {
                 malesuada fames ac ante ipsum primis in faucibus. Quisque
                 gravida tempor diam id finibus. Duis non mi augue.
             </p>
-            <div className="flex justify-around mt-10">
+            <div className="flex flex-wrap md:flex-nowrap justify-center md:justify-between gap-6 mt-10">
                 {featuresData.map((feature) => (
                     <FeatureCard
                         key={feature.title}

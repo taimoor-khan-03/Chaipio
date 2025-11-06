@@ -12,39 +12,45 @@ import {
 const Section = () => {
     return (
         <>
-            <div className="w-full px-30 py-10">
-                <div className="flex items-center justify-between mx-auto max-w-7xl">
+            {/* ✅ Top Follow Section */}
+            <div className="w-full px-6 sm:px-10 md:px-16 lg:px-28 xl:px-40 py-16 sm-w-screen">
+                <div className="flex flex-col md:flex-row items-center justify-between mx-auto max-w-7xl gap-6">
+
+                    {/* Logo */}
                     <Image
                         src="/images/logo_04.png"
                         alt="logo"
                         width={130}
                         height={130}
-                    ></Image>
+                    />
+
+                    {/* Social icons */}
                     <div className="flex items-center gap-4">
-                        <h1 className="text-center font-bold">Follow us</h1>
-                        <div className="Bgcolor w-15 h-15 rounded-full flex justify-center items-center">
-                            <Instagram></Instagram>
+                        <h1 className="font-bold">Follow us</h1>
+
+                        <div className="Bgcolor w-10 h-10 sm:w-12 sm:h-12 rounded-full flex justify-center items-center">
+                            <Instagram />
                         </div>
-                        <div className="Bgcolor w-15 h-15 rounded-full flex justify-center items-center">
-                            <Facebook></Facebook>
-                        </div>{" "}
-                        <div className="Bgcolor w-15 h-15 rounded-full flex justify-center items-center">
-                            <Linkedin></Linkedin>
-                        </div>{" "}
-                        <div className="Bgcolor w-15 h-15 rounded-full flex justify-center items-center">
-                            <Twitter></Twitter>
+                        <div className="Bgcolor w-10 h-10 sm:w-12 sm:h-12 rounded-full flex justify-center items-center">
+                            <Facebook />
+                        </div>
+                        <div className="Bgcolor w-10 h-10 sm:w-12 sm:h-12 rounded-full flex justify-center items-center">
+                            <Linkedin />
+                        </div>
+                        <div className="Bgcolor w-10 h-10 sm:w-12 sm:h-12 rounded-full flex justify-center items-center">
+                            <Twitter />
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div className="w-full py-16 px-20">
-                <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-16 text-white">
-                    {/* About us */}
+            {/* ✅ Footer Grid Section */}
+            <div className="w-full py-16 px-6 sm:px-10 md:px-16 lg:px-20 ">
+                <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16 text-white">
+
+                    {/* About */}
                     <div className="flex flex-col gap-4">
-                        <h1 className="Tcolor text-3xl font-semibold">
-                            About us
-                        </h1>
+                        <h1 className="Tcolor text-3xl font-semibold">About us</h1>
 
                         <p className="text-gray-300 leading-relaxed">
                             Address: 21 Newstreet, <br />
@@ -66,9 +72,7 @@ const Section = () => {
 
                     {/* Explore */}
                     <div className="flex flex-col gap-4">
-                        <h1 className="Tcolor text-3xl font-semibold">
-                            Explore
-                        </h1>
+                        <h1 className="Tcolor text-3xl font-semibold">Explore</h1>
                         <ul className="flex flex-col gap-2 text-gray-300">
                             <li>Home</li>
                             <li>About us</li>
@@ -82,11 +86,8 @@ const Section = () => {
 
                     {/* Recent News */}
                     <div className="flex flex-col gap-6">
-                        <h1 className="Tcolor text-3xl font-semibold">
-                            Recent News
-                        </h1>
+                        <h1 className="Tcolor text-3xl font-semibold">Recent News</h1>
 
-                        {/* News item 1 */}
                         <div className="flex gap-4">
                             <Image
                                 src="/images/blog_01.jpg"
@@ -96,16 +97,13 @@ const Section = () => {
                                 alt="news"
                             />
                             <div className="flex flex-col">
-                                <span className="Tcolor text-sm">
-                                    February 21, 2018
-                                </span>
+                                <span className="Tcolor text-sm">February 21, 2018</span>
                                 <p className="text-gray-300">
                                     3 ways how to test natural Indian tea
                                 </p>
                             </div>
                         </div>
 
-                        {/* News item 2 */}
                         <div className="flex gap-4">
                             <Image
                                 src="/images/blog_02.jpg"
@@ -115,9 +113,7 @@ const Section = () => {
                                 alt="news"
                             />
                             <div className="flex flex-col">
-                                <span className="Tcolor text-sm">
-                                    February 21, 2018
-                                </span>
+                                <span className="Tcolor text-sm">February 21, 2018</span>
                                 <p className="text-gray-300">
                                     Results of international tea conference ‘18
                                 </p>

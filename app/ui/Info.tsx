@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function TeaFeature() {
     return (
-        <section className="w-full Bgcolor py-16 px-6 relative overflow-hidden flex justify-center">
-            <div className="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative">
+        <section className="w-full sm-w-screen Bgcolor px-6 sm:px-10 md:px-16 lg:px-28 xl:px-40 py-20 relative overflow-hidden flex justify-center">
+            <div className="max-w-6xl w-full sm-w-screen grid grid-cols-1 md:grid-cols-2 gap-10 items-center relative">
                 {/* Left Text Section */}
                 <div className="flex flex-col gap-4">
                     <h1 className="text-3xl md:text-4xl font-bold text-black">
@@ -67,12 +67,12 @@ export default function TeaFeature() {
                 </div>
 
                 {/* Right Image Section */}
-                <div className="absolute w-full h-300">
+                <div className="absolute inset-0 z-0 hidden md:block">
                     <Image
                         src="/images/background.png"
                         alt="background"
-                        fill={true}
-                        className="object-contain"
+                        fill
+                        className="object-contain opacity-90"
                     />
                 </div>
             </div>
